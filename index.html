@@ -113,50 +113,73 @@
         </div>
       </section><!-- End About Section -->
 
-      <!-- ======= Skills Section ======= -->
+      <!-- ======= About Section (vidéos) ======= -->
       <section id="about" class="skills section-bg">
+        <style>
+          /* Swiper "À propos" : bullets sous les vidéos */
+          #about .about-slider { overflow: hidden; padding-bottom: 10px; }
+          #about .about-slider .swiper-slide { display: flex; justify-content: center; height: auto; }
+          #about .about-video { width: 100%; max-width: 560px; aspect-ratio: 16 / 9; }
+          #about .about-video iframe { width: 100%; height: 100%; border: 0; display: block; }
+          #about .about-slider .swiper-pagination {
+            position: relative;      /* sous les vidéos, pas par-dessus */
+            bottom: auto;
+            margin-top: 20px;
+            text-align: center;
+          }
+          /*#about .about-slider .swiper-pagination-bullet {
+            width: 12px; height: 12px; margin: 0 6px;
+            background: #999; opacity: .6;
+          }
+          #about .about-slider .swiper-pagination-bullet-active {
+            background: #ffc451; opacity: 1;
+          }*/
+        </style>
+
         <div class="container">
 
           <div class="section-title">
             <h2 id="about-title"></h2>
-            <div id="about-texte">
+            <div id="about-texte"></div>
           </div>
-         <br/><br/>
-          <div class="row justify-content-md-center"> 
+
+          <div class="row justify-content-md-center">
+            <div class="col-12">
+              <div class="about-slider swiper" data-aos="fade-up" data-aos-delay="100">
+                <div class="swiper-wrapper">
+
+                  <div class="swiper-slide">
+                    <div class="about-video">
+                      <iframe src="https://www.youtube.com/embed/BaSDZAvWsB8?si=sAGrgpTmq3ZFAH8J" title="W.A. Mozart | Königin der Nacht | Der Hölle Rache | Oper am See | Béa Droz Soprano" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                  </div>
+
+                  <div class="swiper-slide">
+                    <div class="about-video">
+                      <iframe src="https://www.youtube.com/embed/py4cKftiabo?si=lJKLmXpm--s4a8Rx" title="W.A. Mozart | Königin der Nacht | O zittre nicht" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="about-video">
+                      <iframe src="https://www.youtube.com/embed/l1m2Sfn-6aI?si=B4TzguUH8tVqiHTi" title="A. Vivaldi - In Furore iustissimae irae RV626"loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="about-video">
+                      <iframe src="https://www.youtube.com/embed/c006iTS7v6k?si=2RUu7WkMQe5EaQff" title="C. Monteverdi | Lamento d’Arianna"loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                  </div>
+              
 
 
-            <!-- start modif -->
-           <div class="testimonials-slider swiper swiper-initialized swiper-horizontal swiper-pointer-events" data-aos="fade-up" data-aos-delay="100">
-            <div id="testimonials-swiper" class="swiper-wrapper" aria-live="off" style="transition-duration: 0ms; transform: translate3d(-1668px, 0px, 0px);">
-              <div class="swiper-slide swiper-slide-next">
-                <div class="col-md-auto testimonial-item">
-
-                  <iframe width="560" height="315" src="https://www.youtube.com/embed/BaSDZAvWsB8?si=sAGrgpTmq3ZFAH8J" title="W.A. Mozart | Königin der Nacht | Der Hölle Rache | Oper am See | Béa Droz Soprano" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                 </div>
-
+                <div class="swiper-pagination"></div>
               </div>
             </div>
-            <div class="swiper-slide swiper-slide-next">
-                <div class="col-md-auto testimonial-item">
+          </div>
 
-                 <iframe width="560" height="315" src="https://www.youtube.com/embed/py4cKftiabo?si=lJKLmXpm--s4a8Rx" title="W.A. Mozart | Königin der Nacht | O zittre nicht | Béa Droz | Soprano" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-              </div>
-            </div>
-
-            <div class="swiper-pagination swiper-pagination-clickable swiper-pagination-bullets swiper-pagination-horizontal">
-              <span class="swiper-pagination-bullet" tabindex="0" role="button" aria-label="Go to slide 1"></span>
-              <span class="swiper-pagination-bullet" tabindex="0" role="button" aria-label="Go to slide 2"></span>
-              <span class="swiper-pagination-bullet" tabindex="0" role="button" aria-label="Go to slide 3"></span>
-              <span class="swiper-pagination-bullet swiper-pagination-bullet-active" tabindex="0" role="button" aria-label="Go to slide 4"></span>
-            </div>
-          <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span>
-        
-
-            <!-- end modif -->
-
-         
-      </section><!-- End Skills Section -->
+        </div>
+      </section><!-- End About Section -->
 
       <!-- ======= Resume Section ======= -->
       <section id="resume" class="resume section-bg">
@@ -516,6 +539,18 @@
     <!-- Template Main JS File -->
     <script src="assets/js/main.js"></script>
   <script src="assets/js/gapi.js"></script>
+
+    <script>
+      // Swiper de la section #about (vidéos YouTube)
+      new Swiper('#about .about-slider', {
+        speed: 600,
+        slidesPerView: 1,
+        spaceBetween: 20,
+        autoplay: { delay: 3000, disableOnInteraction: false, pauseOnMouseEnter: true },
+        pagination: { el: '#about .swiper-pagination', type: 'bullets', clickable: true }
+      });
+    </script>
+
 
   </body>
 
